@@ -1,4 +1,4 @@
-[**Open Source Static Analysis Runner (OSSAR)**](https://github.com/ossar-action) runs multiple open source security static analysis tools without the added complexity. It leverages the Microsoft Security Code Analysis (MSCA) engine, detailed below.
+[**Open Source Static Analysis Runner (OSSAR)**](https://github.com/github/ossar-action) runs multiple open source security static analysis tools without the added complexity. It leverages the Microsoft Security Code Analysis (MSCA) engine, detailed below.
 
 ---
 
